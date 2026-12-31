@@ -125,7 +125,7 @@ See("Sarevok")
 !StateCheck("Sarevok",CD_STATE_NOTVALID)
 InParty("cmninaf")
 !StateCheck("cmninaf",CD_STATE_NOTVALID)
-Global("25NinaSarevok1","GLOBAL",1)~ THEN BCMNIN25 SareNina1
+Global("25NinaSarevok1","GLOBAL",1)~ THEN BCMNIN25 SareNina1 // TODO MISSING VARIABLE
 @53
 == BSAREV25 @54
 == BCMNIN25 @55
