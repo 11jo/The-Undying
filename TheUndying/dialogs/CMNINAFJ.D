@@ -219,12 +219,12 @@ END
 
 // Old first quest
 
-IF ~Global("FoundThievesC","GLOBAL",1)
+IF ~Global("CmFoundThievesC","GLOBAL",1)
 // Global("CM_MystraQuest","GLOBAL",0) // Useless
 Dead("cmlillian")
 PartyHasItem("CMBOOK99")~ THEN BEGIN HappyNina
 SAY @79
-= @80 IF ~~ THEN DO ~SetGlobal("FoundThievesC","GLOBAL",2)~ EXIT
+= @80 IF ~~ THEN DO ~SetGlobal("CmFoundThievesC","GLOBAL",2)~ EXIT
 END
 
 /*
