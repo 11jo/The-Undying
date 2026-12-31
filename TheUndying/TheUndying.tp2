@@ -70,6 +70,7 @@ LANGUAGE ~French~
 BEGIN @0
 DESIGNATED 0
 LABEL ~CoM_Solaufein-The-Undying~
+REQUIRE_PREDICATE GAME_IS ~tob bg2ee eet bgt~ ~This mod need BG2:ToB, BG2EE, BGT or EET~
 
 PRINT @1
 PRINT @2
@@ -2125,22 +2126,18 @@ COMPILE ~TheUndying/dialogs/cmtencounters.d~
 // Add NPC dialog references
 
 
+//						DEATHVAR			POST_DIALOG		JOIN_DIALOG			DREAM_SCRIPT		25POST_DIALOG		25JOIN_DIALOG	25DREAM_SCRIPT		25OVERRIDE_SCRIPT
+APPEND ~pdialog.2da~	~CALLISTO           CMCALLIP           CMCALLIJ           CMCALLID           CMCAL25P           CMCAL25J           CMCAL25D           CMCAL25~
+	UNLESS ~CALLISTO~
 
-APPEND ~pdialog.2da~ // TOB append
-~CALLISTO         CMCALLIP               CMCALLIJ             CMCALLID        CMCAL25P           CMCAL25J              CMCAL25D              CMCAL25~
-UNLESS ~CALLISTO~ // we are already there, skip it
+APPEND ~interdia.2da~	~CALLISTO         BCMCALLI          BCMCAL25~
+	UNLESS ~CALLISTO~
 
-APPEND ~interdia.2da~ // TOB append
-~CALLISTO         BCMCALLI          BCMCAL25~
-UNLESS ~CALLISTO~ // we are already there, skip it
+APPEND ~pdialog.2da~	~CMNINAF           CMNINAFP           CMNINAFJ           CMNINAFD           CMNIN25P           CMNIN25J           NINA25D           CMNINA25~
+	UNLESS ~CMNINAF~
 
-APPEND ~pdialog.2da~ // TOB append
-~CMNINAF         CMNINAFP               CMNINAFJ             CMNINAFD         CMNIN25P           CMNIN25J                 NINA25D                 CMNINA25~
-UNLESS ~CMNINAF~
-
-APPEND ~interdia.2da~ // TOB append
-~CMNINAF         BCMNINAF          BCMNIN25~
-UNLESS ~CMNINAF~
+APPEND ~interdia.2da~	~CMNINAF           BCMNINAF           BCMNIN25~
+	UNLESS ~CMNINAF~
 
 
 // Alternate installations

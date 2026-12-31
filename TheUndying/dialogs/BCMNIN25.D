@@ -3,7 +3,7 @@ BEGIN ~BCMNIN25~
 // Begin Anomen Romance. Also begin Nina in depression after father's death.
 
 CHAIN IF
-~
+~ // TODO account for SoA Anomen stuff
 Global("AnomenRomanceActive","GLOBAL",3)
 Global("25NinaAnoRomance","GLOBAL",0)
 InParty("cmninaf")

@@ -670,7 +670,7 @@ InMyArea("callisto")
  @225
 END
 
-// I_C_T2 ANOMENJ 104 CalliAnoEnemy
+// I_C_T2 ANOMENJ 104 CalliAnoEnemy // I_C_T ?
 // == CMCALLIJ IF ~InParty("callisto")~ THEN
 // ~Oh the poor little twit was lead down the wrong path. Boo hoo!~
 // == ANOMENJ IF ~InParty("callisto")~ THEN
@@ -1011,7 +1011,7 @@ InMyArea("callisto")
  @278
 END  
 
-INTERJECT_COPY_TRANS2 TRGRD03 9 CalliTradmeetGuard
+INTERJECT_COPY_TRANS2 TRGRD03 9 CalliTradmeetGuard // I_C_T ?
 == CMCALLIJ IF ~InParty("callisto")
 InMyArea("callisto")
 !StateCheck("callisto",CD_STATE_NOTVALID)~ THEN

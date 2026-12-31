@@ -1,7 +1,7 @@
 
 
 	// Variable used by FUNCTION GW_FIND_DLG_RESPONSE_STRING to find after which transition NPC will be recalled by Fate Spirit.
-			OUTER_SET fatesp_string = 89602  // Neera = 89602 = ~Qu'on m'amène Neera, la demi-elfe magicienne entropiste.~
+			OUTER_SET fatesp_string = 65019  // Nalia
 
 /* ------------- *
  *  Fate Spirit  *

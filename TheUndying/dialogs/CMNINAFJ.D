@@ -517,7 +517,7 @@ InMyArea("cmninaf")
  @153
 END
 
-I_C_T3 CUSTOM 0 NinaCustom // From I_C_T2
+I_C_T2 CUSTOM 0 NinaCustom // I_C_T ?
 == CMNINAFJ IF ~InParty("cmninaf")
 InMyArea("cmninaf")
 !StateCheck("cmninaf",CD_STATE_NOTVALID)~ THEN
@@ -561,7 +561,7 @@ InMyArea("Edwin")
 @159
 END
 
-I_C_T3 HAEGAN 1 NinaHaegan // From I_C_T2
+I_C_T2 HAEGAN 1 NinaHaegan // I_C_T ?
 == CMNINAFJ IF ~InParty("cmninaf")
 InMyArea("cmninaf")
 !StateCheck("cmninaf",CD_STATE_NOTVALID)~ THEN
