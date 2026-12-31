@@ -61,7 +61,7 @@ END
 // Start
 
 IF
-	Global("FoundThievesC","GLOBAL",1)
+	Global("CmFoundThievesC","GLOBAL",1)
 //	Global("CM_MystraQuest","GLOBAL",0) // Useless
 	Dead("cmlillian")
 	PartyHasItem("CMBOOK99") // Tome of Magical Spells

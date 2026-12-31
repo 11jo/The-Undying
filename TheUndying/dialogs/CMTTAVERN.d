@@ -261,7 +261,7 @@ IF ~~ THEN BEGIN 6
 ~ EXIT
 END
 
-IF ~Global("GotBook","GLOBAL",1)
+IF ~Global("CmGotBook","GLOBAL",1)
 ~ THEN BEGIN 7
   SAY @51
   IF ~~ THEN EXIT

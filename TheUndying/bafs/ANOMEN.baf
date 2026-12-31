@@ -34,7 +34,7 @@ IF
 	AreaCheck("AR0400")
 	!Dead("cmninaf")
 	Global("NinaAnomenFlirt1","GLOBAL",0)
-	Global("NinaAnoMatch","GLOBAL",1)
+	Global("NinaAnoMatch","GLOBAL",1) // TODO MISSING VARIABLE
 	ActionListEmpty()
 	!ActuallyInCombat()
 	InParty("cmninaf")

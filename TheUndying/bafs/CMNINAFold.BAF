@@ -8,7 +8,7 @@ THEN
 END
 
 IF
-	Global("FoundThievesC","GLOBAL",1)
+	Global("CmFoundThievesC","GLOBAL",1)
 	Global("MystraQuest","GLOBAL",0)
 	Dead("cmlillian")
 	PartyHasItem("CMBOOK99") // Tome of Magical Spells
