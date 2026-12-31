@@ -4,7 +4,7 @@ IF
 THEN
 	RESPONSE #100
 		CreateCreature("CMMORIA",[261.611],5)
-		SetGlobal("NinaHomeAttack","AR2800",2)
+		SetGlobal("NinaHomeAttack","GLOBAL",2)
 		SetGlobal("CMMoriaExists","MYAREA",1)
 		Continue()
 END
